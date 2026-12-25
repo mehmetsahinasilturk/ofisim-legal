@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ofisim Mobil — Destek / Support</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --brand: #2563eb;
+      --brand-soft: #eff6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 20px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--brand);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      margin-left: 16px;
+      font-weight: 500;
+    }
+    nav a:hover, nav a.active { color: var(--brand); }
+    main { padding: 32px 20px 64px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .lang-jump {
+      display: inline-flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .lang-jump a {
+      background: var(--brand-soft);
+      color: var(--brand);
+      padding: 6px 14px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .cta {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.65rem; }
+    h2 { margin: 22px 0 6px; font-size: 1.08rem; color: var(--text); }
+    p, li { color: #334155; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 18px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+    }
+    a { color: var(--brand); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <span class="logo">O</span>
+        <span>Ofisim Mobil</span>
+      </a>
+      <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="privacy.html">Gizlilik / Privacy</a>
+        <a href="terms.html">Koşullar / Terms</a>
+        <a href="support.html" class="active">Destek / Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="lang-jump">
+      <a href="#tr">Türkçe</a>
+      <a href="#en">English</a>
+    </div>
+
+    <section class="card" id="tr">
+      <h1>Ofisim Mobil — Destek ve Sık Sorulan Sorular</h1>
+      <p class="meta">Sorularınız, hata bildirimleriniz veya özellik önerileriniz için doğrudan e-posta gönderebilirsiniz.</p>
+      <a class="cta" href="mailto:mehmetsahinasilturk@gmail.com?subject=Ofisim%20Mobil%20Destek">mehmetsahinasilturk@gmail.com</a>
+
+      <h2>1. Dosyalarım nerede saklanıyor, nasıl yedeklerim?</h2>
+      <p>Tüm belgeleriniz yalnızca kendi cihazınızda saklanır; bulut sunucumuza yüklenmez. Önemli dosyalarınızı düzenli olarak paylaş / dışa aktar menüsünden e-posta, Drive, iCloud veya bilgisayarınıza kaydetmenizi öneririz.</p>
+
+      <h2>2. Teleprompter Kamera Stüdyosu kamera/mikrofon izni istiyor</h2>
+      <p>Metin akışı modu izin gerektirmeden ücretsiz çalışır. Video kaydı için iOS/Android <strong>Ayarlar &gt; Ofisim</strong> altından <strong>Kamera</strong> ve <strong>Mikrofon</strong> izinlerini etkinleştirin.</p>
+
+      <h2>3. Çevrimdışı Belge Tarayıcı (OCR) daha iyi sonuç versin diye ne yapmalıyım?</h2>
+      <p>Belgeyi iyi aydınlatılmış düz bir zeminde, kamerayı sayfaya paralel tutarak ve gölge düşürmeden çekin. OCR işlemi tamamen cihaz üzerinde (Android ML Kit / iOS Vision) yapılır.</p>
+
+      <h2>4. OBS Masaüstü Kumandası (Pro) bilgisayarıma nasıl bağlanır?</h2>
+      <ol>
+        <li>Bilgisayarınızda <strong>OBS Studio (v28 veya üzeri)</strong> uygulamasını açın.</li>
+        <li><strong>Araçlar &gt; WebSocket Sunucu Ayarları</strong> menüsünden sunucuyu etkinleştirin (varsayılan port: <code>4455</code>).</li>
+        <li>Telefon ve bilgisayar aynı Wi-Fi ağındayken <strong>Stüdyo &gt; OBS Kumanda</strong> ekranına bilgisayarın yerel IP adresini (ör. <code>192.168.1.10</code>) ve varsa parolanızı girin.</li>
+        <li>iOS'ta ilk bağlantıda çıkan <strong>Yerel Ağ (Local Network)</strong> iznini onaylayın.</li>
+      </ol>
+
+      <h2>5. Satın almalarımı nasıl geri yüklerim?</h2>
+      <p>Cihaz değiştirdiyseniz veya uygulamayı yeniden kurduysanız, <strong>Ayarlar &gt; Ofisim Pro</strong> ekranındaki <strong>Satın Almaları Geri Yükle</strong> düğmesine dokunun. Aynı Apple ID veya Google Play hesabıyla oturum açtığınızdan emin olun.</p>
+    </section>
+
+    <section class="card" id="en">
+      <h1>Ofisim Mobile — Support &amp; FAQ</h1>
+      <p class="meta">For questions, bug reports, or feature requests, reach out directly by email.</p>
+      <a class="cta" href="mailto:mehmetsahinasilturk@gmail.com?subject=Ofisim%20Mobile%20Support">mehmetsahinasilturk@gmail.com</a>
+
+      <h2>1. Where are my files stored and how do I back them up?</h2>
+      <p>All files are stored exclusively on your device and never uploaded to our servers. We recommend regularly backing up important documents via Share / Export to iCloud, Google Drive, email, or your computer.</p>
+
+      <h2>2. Teleprompter Camera Studio permissions</h2>
+      <p>Text-only teleprompter scrolling works free without permissions. To record video, enable <strong>Camera</strong> and <strong>Microphone</strong> under your device's <strong>Settings &gt; Ofisim</strong>.</p>
+
+      <h2>3. Tips for better Offline OCR results</h2>
+      <p>Photograph documents on a flat, well-lit surface while keeping the phone parallel to the page. OCR runs entirely on-device using Google ML Kit (Android) or Apple Vision (iOS).</p>
+
+      <h2>4. How to connect OBS Desktop Link (Pro)</h2>
+      <ol>
+        <li>Open <strong>OBS Studio (v28+)</strong> on your computer.</li>
+        <li>Go to <strong>Tools &gt; WebSocket Server Settings</strong> and enable the server (default port: <code>4455</code>).</li>
+        <li>Make sure your phone and PC share the same Wi-Fi network, then enter your PC's local IP address (e.g. <code>192.168.1.10</code>) and password in <strong>Studio &gt; OBS Remote</strong>.</li>
+        <li>On iOS, allow the <strong>Local Network</strong> permission prompt on first connection.</li>
+      </ol>
+
+      <h2>5. How do I restore my Pro purchase?</h2>
+      <p>If you reinstall the App or switch devices, open <strong>Settings &gt; Ofisim Pro</strong> and tap <strong>Restore Purchases</strong> while signed in with the same Apple ID or Google Play account.</p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Para Pusula App Center &middot; Ofisim Mobil
+  </footer>
+</body>
+</html>
